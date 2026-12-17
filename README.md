@@ -6,6 +6,7 @@
 
 ## Скачать
 
-https://github.com/Cyrussso/Launcher/releases
+https://github.com/
+
 
 BMPLauncher — независимый лаунчер Minecraft Java Edition, не связанный с Mojang или Microsoft.
